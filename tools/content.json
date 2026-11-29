@@ -47,8 +47,8 @@
     ],
     [
      "updated",
-     "Last updated: November 19, 2026",
-     "Son güncelleme: 19 Kasım 2026"
+     "Last updated: November 28, 2026",
+     "Son güncelleme: 28 Kasım 2026"
     ],
     [
      "p",
@@ -164,8 +164,8 @@
     ],
     [
      "p",
-     "Vyne does not collect your location, contacts, microphone or browsing activity, and never asks for your real name. Vyne does not read or upload your photo library: when you add photos to a visit in Places, you pick each one in your phone's photo picker and Vyne gets only those. It keeps a new copy of each on your phone, without the location and camera details stored in the original, and these photos stay on your phone: they are not in Vyne's cloud, a shared profile or a backup file. People you add on the People page are typed in by you; Vyne does not read your phone's contacts. Vyne shows no ads and contains no advertising or analytics SDKs. If that ever changes, this policy will be updated before the change takes effect.",
-     "Vyne konumunu, rehberini, mikrofonunu ya da internet geçmişini toplamaz ve gerçek adını hiç sormaz. Vyne fotoğraf arşivini okumaz ve yüklemez: Yerler'de bir ziyarete fotoğraf eklediğinde her birini telefonunun fotoğraf seçicisinde sen seçersin ve Vyne yalnızca onları alır. Her birinin yeni bir kopyasını, aslındaki konum ve kamera bilgileri olmadan telefonunda tutar; bu fotoğraflar telefonunda kalır: Vyne'ın bulutuna, bir ortak profile ya da yedek dosyasına girmez. Çevre sayfasına eklediğin kişileri sen yazarsın; Vyne telefonunun rehberini okumaz. Vyne reklam göstermez ve içinde reklam ya da analiz SDK'sı yoktur. Bu bir gün değişirse, bu politika değişiklik yürürlüğe girmeden önce güncellenir."
+     "Vyne does not collect your location, contacts, microphone or browsing activity, and never asks for your real name. Vyne does not read or upload your photo library: when you add photos to a visit in Places, you pick each one in your phone's photo picker and Vyne gets only those. It keeps a new copy of each on your phone, without the location and camera details stored in the original, and these photos stay on your phone: they are not in Vyne's cloud, a shared profile or a backup file. When you import a bank statement in Budget (CSV or PDF), your phone reads the file itself and nothing is uploaded; only the transactions you choose to add are saved, as ordinary Budget entries. People you add on the People page are typed in by you; Vyne does not read your phone's contacts. Vyne shows no ads and contains no advertising or analytics SDKs. If that ever changes, this policy will be updated before the change takes effect.",
+     "Vyne konumunu, rehberini, mikrofonunu ya da internet geçmişini toplamaz ve gerçek adını hiç sormaz. Vyne fotoğraf arşivini okumaz ve yüklemez: Yerler'de bir ziyarete fotoğraf eklediğinde her birini telefonunun fotoğraf seçicisinde sen seçersin ve Vyne yalnızca onları alır. Her birinin yeni bir kopyasını, aslındaki konum ve kamera bilgileri olmadan telefonunda tutar; bu fotoğraflar telefonunda kalır: Vyne'ın bulutuna, bir ortak profile ya da yedek dosyasına girmez. Bütçe'ye banka ekstresi aktardığında (CSV ya da PDF) dosyayı telefonun kendisi okur ve hiçbir şey yüklenmez; yalnızca eklemeyi seçtiğin hareketler, sıradan Bütçe kayıtları olarak kaydedilir. Çevre sayfasına eklediğin kişileri sen yazarsın; Vyne telefonunun rehberini okumaz. Vyne reklam göstermez ve içinde reklam ya da analiz SDK'sı yoktur. Bu bir gün değişirse, bu politika değişiklik yürürlüğe girmeden önce güncellenir."
     ],
     [
      "h2",
